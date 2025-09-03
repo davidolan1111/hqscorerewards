@@ -5,9 +5,9 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'Empower FCU ScoreCard Rewards',
+  description: 'Empower FCU ScoreCard Rewards',
+  generator: 'Empower FCU ScoreCard Rewards',
 }
 
 export default function RootLayout({
